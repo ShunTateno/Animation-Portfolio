@@ -1,0 +1,7 @@
+# Large animation media files
+images/*.gif
+Animation Videos/*.mov
+
+# macOS system files
+.DS_Store
+**/.DS_Store
